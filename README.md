@@ -401,5 +401,5 @@ If you use this simulator in research, please cite:
 
 ```
 Padel Americana Tournament Simulator
-https://github.com/yourusername/padel_sim
+https://github.com/ahmed-h-abdelhadi/padel-americana-simulator
 ```
